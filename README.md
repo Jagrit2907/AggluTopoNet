@@ -117,7 +117,6 @@ python main.py
 
 ## Future Improvements
 
-- Apply Persistent Homology directly to intermediate CNN feature maps.
 - Test on larger and independent datasets.
 - Improve model generalization.
 - Explore additional feature extraction and fusion techniques.
