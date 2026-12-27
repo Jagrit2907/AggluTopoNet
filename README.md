@@ -16,7 +16,6 @@ The project follows five main steps:
 4. **Feature Fusion:** Combines both feature sets into a 620-dimensional representation.
 5. **Classification:** Uses a Decision Tree classifier to predict the blood group.
 
-*Note: The primary implementation applies Persistent Homology to grayscale reaction-well images. Experiments involving CNN feature-map topology are maintained separately.*
 
 ## Dataset
 
