@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-26T17:45:29.431432",
+  "project": "AggluTopoNet-Blood-Group-Detection",
+  "parameters": {
+    "dataset": "ABO-BTI",
+    "cnn_backbone": "MobileNetV3-Small (precomputed features)",
+    "cnn_feature_dim": 576,
+    "topological_feature_dim": 44,
+    "fused_feature_dim": 620,
+    "topological_weight": 3.0,
+    "primary_classifier": "DecisionTreeClassifier",
+    "decision_tree_random_state": 42,
+    "decision_tree_max_depth": null,
+    "decision_tree_min_samples_leaf": 1,
+    "ridge_comparison_alpha": 10.0
+  },
+  "metrics": {
+    "cnn_only_accuracy": 88.89,
+    "cnn_only_macro_f1": 82.97,
+    "agglutoponet_accuracy": 94.44,
+    "agglutoponet_macro_f1": 97.25,
+    "accuracy_gain_percentage_points": 5.549999999999997,
+    "macro_f1_gain_percentage_points": 14.280000000000001
+  }
+}

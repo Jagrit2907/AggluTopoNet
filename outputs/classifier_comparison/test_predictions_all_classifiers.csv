@@ -1,0 +1,181 @@
+Classifier,File,True Class,Predicted Class,Correct
+Decision Tree,6bbb6907af3c.jpg,A negative,A negative,True
+Decision Tree,07a576d6a81d.jpg,A positive,A positive,True
+Decision Tree,8445a8a5588d.jpg,A positive,O positive,False
+Decision Tree,9d260fdaac07.jpg,A positive,A positive,True
+Decision Tree,bc70f145c727.jpg,A positive,A positive,True
+Decision Tree,99aaf7560650.jpg,AB negative,AB negative,True
+Decision Tree,a4f5343b68a4.jpg,AB positive,AB positive,True
+Decision Tree,01f8d62c66b3.jpg,B negative,B negative,True
+Decision Tree,3f4462eb4760.jpg,B positive,B positive,True
+Decision Tree,8890b2d41400.jpg,B positive,B positive,True
+Decision Tree,ab3e98f7bd2a.jpg,B positive,B positive,True
+Decision Tree,cf5eb81f76eb.jpg,O negative,O negative,True
+Decision Tree,4ae7d92e9afc.jpg,O positive,O positive,True
+Decision Tree,6630f5daeb46.jpg,O positive,O positive,True
+Decision Tree,a7b573ff1011.jpg,O positive,O positive,True
+Decision Tree,c693162c2fb8.jpg,O positive,O positive,True
+Decision Tree,ca757fd56a6b.jpg,O positive,O positive,True
+Decision Tree,d3cd074b0b29.jpg,O positive,O positive,True
+Ridge Classifier,6bbb6907af3c.jpg,A negative,A negative,True
+Ridge Classifier,07a576d6a81d.jpg,A positive,O positive,False
+Ridge Classifier,8445a8a5588d.jpg,A positive,O positive,False
+Ridge Classifier,9d260fdaac07.jpg,A positive,O positive,False
+Ridge Classifier,bc70f145c727.jpg,A positive,A positive,True
+Ridge Classifier,99aaf7560650.jpg,AB negative,AB negative,True
+Ridge Classifier,a4f5343b68a4.jpg,AB positive,AB positive,True
+Ridge Classifier,01f8d62c66b3.jpg,B negative,B negative,True
+Ridge Classifier,3f4462eb4760.jpg,B positive,B positive,True
+Ridge Classifier,8890b2d41400.jpg,B positive,B positive,True
+Ridge Classifier,ab3e98f7bd2a.jpg,B positive,B positive,True
+Ridge Classifier,cf5eb81f76eb.jpg,O negative,O negative,True
+Ridge Classifier,4ae7d92e9afc.jpg,O positive,O positive,True
+Ridge Classifier,6630f5daeb46.jpg,O positive,O positive,True
+Ridge Classifier,a7b573ff1011.jpg,O positive,O positive,True
+Ridge Classifier,c693162c2fb8.jpg,O positive,O positive,True
+Ridge Classifier,ca757fd56a6b.jpg,O positive,O positive,True
+Ridge Classifier,d3cd074b0b29.jpg,O positive,O positive,True
+LDA,6bbb6907af3c.jpg,A negative,A negative,True
+LDA,07a576d6a81d.jpg,A positive,O positive,False
+LDA,8445a8a5588d.jpg,A positive,O negative,False
+LDA,9d260fdaac07.jpg,A positive,O negative,False
+LDA,bc70f145c727.jpg,A positive,O negative,False
+LDA,99aaf7560650.jpg,AB negative,AB negative,True
+LDA,a4f5343b68a4.jpg,AB positive,AB positive,True
+LDA,01f8d62c66b3.jpg,B negative,B negative,True
+LDA,3f4462eb4760.jpg,B positive,B positive,True
+LDA,8890b2d41400.jpg,B positive,B positive,True
+LDA,ab3e98f7bd2a.jpg,B positive,B positive,True
+LDA,cf5eb81f76eb.jpg,O negative,O negative,True
+LDA,4ae7d92e9afc.jpg,O positive,O positive,True
+LDA,6630f5daeb46.jpg,O positive,O positive,True
+LDA,a7b573ff1011.jpg,O positive,O positive,True
+LDA,c693162c2fb8.jpg,O positive,O positive,True
+LDA,ca757fd56a6b.jpg,O positive,O positive,True
+LDA,d3cd074b0b29.jpg,O positive,O positive,True
+Logistic Regression,6bbb6907af3c.jpg,A negative,A negative,True
+Logistic Regression,07a576d6a81d.jpg,A positive,O positive,False
+Logistic Regression,8445a8a5588d.jpg,A positive,O positive,False
+Logistic Regression,9d260fdaac07.jpg,A positive,O positive,False
+Logistic Regression,bc70f145c727.jpg,A positive,O positive,False
+Logistic Regression,99aaf7560650.jpg,AB negative,AB negative,True
+Logistic Regression,a4f5343b68a4.jpg,AB positive,AB positive,True
+Logistic Regression,01f8d62c66b3.jpg,B negative,B negative,True
+Logistic Regression,3f4462eb4760.jpg,B positive,B positive,True
+Logistic Regression,8890b2d41400.jpg,B positive,B positive,True
+Logistic Regression,ab3e98f7bd2a.jpg,B positive,B positive,True
+Logistic Regression,cf5eb81f76eb.jpg,O negative,O negative,True
+Logistic Regression,4ae7d92e9afc.jpg,O positive,O positive,True
+Logistic Regression,6630f5daeb46.jpg,O positive,O positive,True
+Logistic Regression,a7b573ff1011.jpg,O positive,O positive,True
+Logistic Regression,c693162c2fb8.jpg,O positive,O positive,True
+Logistic Regression,ca757fd56a6b.jpg,O positive,O positive,True
+Logistic Regression,d3cd074b0b29.jpg,O positive,O positive,True
+RBF SVM,6bbb6907af3c.jpg,A negative,A negative,True
+RBF SVM,07a576d6a81d.jpg,A positive,O positive,False
+RBF SVM,8445a8a5588d.jpg,A positive,O positive,False
+RBF SVM,9d260fdaac07.jpg,A positive,O positive,False
+RBF SVM,bc70f145c727.jpg,A positive,O positive,False
+RBF SVM,99aaf7560650.jpg,AB negative,AB negative,True
+RBF SVM,a4f5343b68a4.jpg,AB positive,AB positive,True
+RBF SVM,01f8d62c66b3.jpg,B negative,B negative,True
+RBF SVM,3f4462eb4760.jpg,B positive,B positive,True
+RBF SVM,8890b2d41400.jpg,B positive,B positive,True
+RBF SVM,ab3e98f7bd2a.jpg,B positive,B positive,True
+RBF SVM,cf5eb81f76eb.jpg,O negative,O negative,True
+RBF SVM,4ae7d92e9afc.jpg,O positive,O positive,True
+RBF SVM,6630f5daeb46.jpg,O positive,O positive,True
+RBF SVM,a7b573ff1011.jpg,O positive,O positive,True
+RBF SVM,c693162c2fb8.jpg,O positive,O positive,True
+RBF SVM,ca757fd56a6b.jpg,O positive,O positive,True
+RBF SVM,d3cd074b0b29.jpg,O positive,O positive,True
+KNN,6bbb6907af3c.jpg,A negative,A negative,True
+KNN,07a576d6a81d.jpg,A positive,O positive,False
+KNN,8445a8a5588d.jpg,A positive,O positive,False
+KNN,9d260fdaac07.jpg,A positive,O positive,False
+KNN,bc70f145c727.jpg,A positive,O positive,False
+KNN,99aaf7560650.jpg,AB negative,AB negative,True
+KNN,a4f5343b68a4.jpg,AB positive,AB positive,True
+KNN,01f8d62c66b3.jpg,B negative,A negative,False
+KNN,3f4462eb4760.jpg,B positive,B positive,True
+KNN,8890b2d41400.jpg,B positive,B positive,True
+KNN,ab3e98f7bd2a.jpg,B positive,B positive,True
+KNN,cf5eb81f76eb.jpg,O negative,O negative,True
+KNN,4ae7d92e9afc.jpg,O positive,O positive,True
+KNN,6630f5daeb46.jpg,O positive,O positive,True
+KNN,a7b573ff1011.jpg,O positive,O positive,True
+KNN,c693162c2fb8.jpg,O positive,O positive,True
+KNN,ca757fd56a6b.jpg,O positive,O positive,True
+KNN,d3cd074b0b29.jpg,O positive,O positive,True
+Extra Trees,6bbb6907af3c.jpg,A negative,A negative,True
+Extra Trees,07a576d6a81d.jpg,A positive,O positive,False
+Extra Trees,8445a8a5588d.jpg,A positive,O positive,False
+Extra Trees,9d260fdaac07.jpg,A positive,O positive,False
+Extra Trees,bc70f145c727.jpg,A positive,O positive,False
+Extra Trees,99aaf7560650.jpg,AB negative,AB negative,True
+Extra Trees,a4f5343b68a4.jpg,AB positive,AB positive,True
+Extra Trees,01f8d62c66b3.jpg,B negative,B negative,True
+Extra Trees,3f4462eb4760.jpg,B positive,B positive,True
+Extra Trees,8890b2d41400.jpg,B positive,B positive,True
+Extra Trees,ab3e98f7bd2a.jpg,B positive,B positive,True
+Extra Trees,cf5eb81f76eb.jpg,O negative,O negative,True
+Extra Trees,4ae7d92e9afc.jpg,O positive,O positive,True
+Extra Trees,6630f5daeb46.jpg,O positive,O positive,True
+Extra Trees,a7b573ff1011.jpg,O positive,O positive,True
+Extra Trees,c693162c2fb8.jpg,O positive,O positive,True
+Extra Trees,ca757fd56a6b.jpg,O positive,O positive,True
+Extra Trees,d3cd074b0b29.jpg,O positive,O positive,True
+Linear SVM,6bbb6907af3c.jpg,A negative,A negative,True
+Linear SVM,07a576d6a81d.jpg,A positive,O positive,False
+Linear SVM,8445a8a5588d.jpg,A positive,O positive,False
+Linear SVM,9d260fdaac07.jpg,A positive,O positive,False
+Linear SVM,bc70f145c727.jpg,A positive,O negative,False
+Linear SVM,99aaf7560650.jpg,AB negative,AB negative,True
+Linear SVM,a4f5343b68a4.jpg,AB positive,AB positive,True
+Linear SVM,01f8d62c66b3.jpg,B negative,B negative,True
+Linear SVM,3f4462eb4760.jpg,B positive,B positive,True
+Linear SVM,8890b2d41400.jpg,B positive,B positive,True
+Linear SVM,ab3e98f7bd2a.jpg,B positive,B positive,True
+Linear SVM,cf5eb81f76eb.jpg,O negative,O negative,True
+Linear SVM,4ae7d92e9afc.jpg,O positive,O positive,True
+Linear SVM,6630f5daeb46.jpg,O positive,O positive,True
+Linear SVM,a7b573ff1011.jpg,O positive,O positive,True
+Linear SVM,c693162c2fb8.jpg,O positive,O positive,True
+Linear SVM,ca757fd56a6b.jpg,O positive,O positive,True
+Linear SVM,d3cd074b0b29.jpg,O positive,O positive,True
+Random Forest,6bbb6907af3c.jpg,A negative,A negative,True
+Random Forest,07a576d6a81d.jpg,A positive,B positive,False
+Random Forest,8445a8a5588d.jpg,A positive,O positive,False
+Random Forest,9d260fdaac07.jpg,A positive,B positive,False
+Random Forest,bc70f145c727.jpg,A positive,O positive,False
+Random Forest,99aaf7560650.jpg,AB negative,AB negative,True
+Random Forest,a4f5343b68a4.jpg,AB positive,AB positive,True
+Random Forest,01f8d62c66b3.jpg,B negative,B negative,True
+Random Forest,3f4462eb4760.jpg,B positive,B positive,True
+Random Forest,8890b2d41400.jpg,B positive,B positive,True
+Random Forest,ab3e98f7bd2a.jpg,B positive,B positive,True
+Random Forest,cf5eb81f76eb.jpg,O negative,O negative,True
+Random Forest,4ae7d92e9afc.jpg,O positive,O positive,True
+Random Forest,6630f5daeb46.jpg,O positive,O positive,True
+Random Forest,a7b573ff1011.jpg,O positive,O positive,True
+Random Forest,c693162c2fb8.jpg,O positive,O positive,True
+Random Forest,ca757fd56a6b.jpg,O positive,O positive,True
+Random Forest,d3cd074b0b29.jpg,O positive,O positive,True
+Gaussian Naive Bayes,6bbb6907af3c.jpg,A negative,A negative,True
+Gaussian Naive Bayes,07a576d6a81d.jpg,A positive,B positive,False
+Gaussian Naive Bayes,8445a8a5588d.jpg,A positive,O positive,False
+Gaussian Naive Bayes,9d260fdaac07.jpg,A positive,B positive,False
+Gaussian Naive Bayes,bc70f145c727.jpg,A positive,O positive,False
+Gaussian Naive Bayes,99aaf7560650.jpg,AB negative,B positive,False
+Gaussian Naive Bayes,a4f5343b68a4.jpg,AB positive,AB positive,True
+Gaussian Naive Bayes,01f8d62c66b3.jpg,B negative,B negative,True
+Gaussian Naive Bayes,3f4462eb4760.jpg,B positive,B positive,True
+Gaussian Naive Bayes,8890b2d41400.jpg,B positive,B positive,True
+Gaussian Naive Bayes,ab3e98f7bd2a.jpg,B positive,B positive,True
+Gaussian Naive Bayes,cf5eb81f76eb.jpg,O negative,O negative,True
+Gaussian Naive Bayes,4ae7d92e9afc.jpg,O positive,O positive,True
+Gaussian Naive Bayes,6630f5daeb46.jpg,O positive,O positive,True
+Gaussian Naive Bayes,a7b573ff1011.jpg,O positive,O positive,True
+Gaussian Naive Bayes,c693162c2fb8.jpg,O positive,O positive,True
+Gaussian Naive Bayes,ca757fd56a6b.jpg,O positive,O positive,True
+Gaussian Naive Bayes,d3cd074b0b29.jpg,O positive,O positive,True

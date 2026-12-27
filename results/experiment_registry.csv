@@ -1,0 +1,6 @@
+Experiment,Status,Backbone_or_method,Features,Accuracy_percent,Macro_F1_percent,Provenance_Notes
+Classical ML baseline,Completed,HOG + HSV + class-weighted RBF-SVM,Handcrafted HOG and HSV,72.22,70.09,Report controlled comparison; 18-image test set
+CNN baseline (separate experiment),Completed,MobileNetV3-Small frozen + RBF-SVM,576-D CNN embedding,77.78,84.38,Report exploratory validation-selected experiment; C=10; separate from controlled comparison
+CNN + Betti curves + persistence entropy,Completed,MobileNetV3-Small frozen + RBF-SVM,CNN embedding plus Betti curves and persistence entropy,77.78,84.38,Report exploratory validation-selected experiment; C=10; separate from CNN baseline and controlled comparison
+ResNet18 CNN baseline,Implementation added; run pending,ResNet18 pretrained frozen + RBF-SVM,512-D pooled CNN embedding,,,New experiment script; fixed C=1; no results claimed until executed
+ResNet18 CNN + intermediate topological features,Implementation added; run pending,ResNet18 layer3 intermediate feature map + cubical PH + RBF-SVM,512-D CNN plus Betti curves and persistence entropy/statistics,,,New experiment script; fixed C=1; no results claimed until executed

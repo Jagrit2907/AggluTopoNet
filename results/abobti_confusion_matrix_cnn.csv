@@ -1,0 +1,9 @@
+,A negative,A positive,AB negative,AB positive,B negative,B positive,O negative,O positive
+A negative,1,0,0,0,0,0,0,0
+A positive,0,0,0,0,0,0,0,4
+AB negative,0,0,1,0,0,0,0,0
+AB positive,0,0,0,1,0,0,0,0
+B negative,0,0,0,0,1,0,0,0
+B positive,0,0,0,0,0,3,0,0
+O negative,0,0,0,0,0,0,1,0
+O positive,0,0,0,0,0,0,0,6

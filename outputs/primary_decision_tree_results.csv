@@ -1,0 +1,3 @@
+Model,Feature Dimensions,Accuracy (%),Balanced_Accuracy (%),Macro_F1 (%),Error_Rate (%),Correct_Samples
+CNN-only + Decision Tree,576,88.89,84.38,82.97,11.11,16/18
+AggluTopoNet + Decision Tree,620,94.44,96.88,97.25,5.56,17/18

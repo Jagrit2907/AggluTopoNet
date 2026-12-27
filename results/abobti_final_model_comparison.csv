@@ -1,0 +1,4 @@
+Model,Feature_Dimensions,Accuracy (%),Balanced_Accuracy (%),Macro_Precision (%),Macro_Recall (%),Macro_F1 (%),Weighted_F1 (%),Correct_Samples
+CNN Baseline (MobileNetV3-Small),576,77.78,87.5,82.5,87.5,84.38,69.44,14/18
+AggluTopoNet (CNN + Topological ROIs),620,83.33,90.62,95.83,90.62,90.0,80.0,15/18
+Absolute Gain / Performance Delta,+44,+5.56%,+3.12%,+13.33%,+3.12%,+5.62%,+10.56%,+1 sample

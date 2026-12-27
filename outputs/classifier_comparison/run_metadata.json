@@ -1,0 +1,35 @@
+{
+  "feature_file": "C:\\Users\\Jagrit mittal\\Downloads\\AggluTopoNet_Project_Executed\\AggluTopoNet_Project\\checkpoints\\extracted_features.npz",
+  "training_samples": 86,
+  "test_samples": 18,
+  "cnn_feature_dimension": 576,
+  "topology_feature_dimension": 44,
+  "fused_feature_dimension": 620,
+  "topology_weight": 3.0,
+  "cv_folds": 3,
+  "cv_method": "StratifiedKFold(shuffle=True), applied to training partition only",
+  "random_state": 42,
+  "class_order": [
+    "A negative",
+    "A positive",
+    "AB negative",
+    "AB positive",
+    "B negative",
+    "B positive",
+    "O negative",
+    "O positive"
+  ],
+  "classifiers": [
+    "Decision Tree",
+    "Ridge Classifier",
+    "LDA",
+    "Logistic Regression",
+    "RBF SVM",
+    "KNN",
+    "Extra Trees",
+    "Linear SVM",
+    "Random Forest",
+    "Gaussian Naive Bayes"
+  ],
+  "note": "Features are precomputed in the supplied NPZ. Each CNN and PH scaler is fitted only on the relevant training fold or full training partition. Test metrics are descriptive because the same small held-out test set is evaluated for every classifier."
+}

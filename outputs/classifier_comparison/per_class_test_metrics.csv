@@ -1,0 +1,81 @@
+Classifier,Class,Precision (%),Recall (%),F1-score (%),Support
+Decision Tree,A negative,100.0,100.0,100.0,1
+Decision Tree,A positive,100.0,75.0,85.71428571428571,4
+Decision Tree,AB negative,100.0,100.0,100.0,1
+Decision Tree,AB positive,100.0,100.0,100.0,1
+Decision Tree,B negative,100.0,100.0,100.0,1
+Decision Tree,B positive,100.0,100.0,100.0,3
+Decision Tree,O negative,100.0,100.0,100.0,1
+Decision Tree,O positive,85.71428571428571,100.0,92.3076923076923,6
+Ridge Classifier,A negative,100.0,100.0,100.0,1
+Ridge Classifier,A positive,100.0,25.0,40.0,4
+Ridge Classifier,AB negative,100.0,100.0,100.0,1
+Ridge Classifier,AB positive,100.0,100.0,100.0,1
+Ridge Classifier,B negative,100.0,100.0,100.0,1
+Ridge Classifier,B positive,100.0,100.0,100.0,3
+Ridge Classifier,O negative,100.0,100.0,100.0,1
+Ridge Classifier,O positive,66.66666666666666,100.0,80.0,6
+LDA,A negative,100.0,100.0,100.0,1
+LDA,A positive,0.0,0.0,0.0,4
+LDA,AB negative,100.0,100.0,100.0,1
+LDA,AB positive,100.0,100.0,100.0,1
+LDA,B negative,100.0,100.0,100.0,1
+LDA,B positive,100.0,100.0,100.0,3
+LDA,O negative,25.0,100.0,40.0,1
+LDA,O positive,85.71428571428571,100.0,92.3076923076923,6
+Logistic Regression,A negative,100.0,100.0,100.0,1
+Logistic Regression,A positive,0.0,0.0,0.0,4
+Logistic Regression,AB negative,100.0,100.0,100.0,1
+Logistic Regression,AB positive,100.0,100.0,100.0,1
+Logistic Regression,B negative,100.0,100.0,100.0,1
+Logistic Regression,B positive,100.0,100.0,100.0,3
+Logistic Regression,O negative,100.0,100.0,100.0,1
+Logistic Regression,O positive,60.0,100.0,75.0,6
+RBF SVM,A negative,100.0,100.0,100.0,1
+RBF SVM,A positive,0.0,0.0,0.0,4
+RBF SVM,AB negative,100.0,100.0,100.0,1
+RBF SVM,AB positive,100.0,100.0,100.0,1
+RBF SVM,B negative,100.0,100.0,100.0,1
+RBF SVM,B positive,100.0,100.0,100.0,3
+RBF SVM,O negative,100.0,100.0,100.0,1
+RBF SVM,O positive,60.0,100.0,75.0,6
+KNN,A negative,50.0,100.0,66.66666666666666,1
+KNN,A positive,0.0,0.0,0.0,4
+KNN,AB negative,100.0,100.0,100.0,1
+KNN,AB positive,100.0,100.0,100.0,1
+KNN,B negative,0.0,0.0,0.0,1
+KNN,B positive,100.0,100.0,100.0,3
+KNN,O negative,100.0,100.0,100.0,1
+KNN,O positive,60.0,100.0,75.0,6
+Extra Trees,A negative,100.0,100.0,100.0,1
+Extra Trees,A positive,0.0,0.0,0.0,4
+Extra Trees,AB negative,100.0,100.0,100.0,1
+Extra Trees,AB positive,100.0,100.0,100.0,1
+Extra Trees,B negative,100.0,100.0,100.0,1
+Extra Trees,B positive,100.0,100.0,100.0,3
+Extra Trees,O negative,100.0,100.0,100.0,1
+Extra Trees,O positive,60.0,100.0,75.0,6
+Linear SVM,A negative,100.0,100.0,100.0,1
+Linear SVM,A positive,0.0,0.0,0.0,4
+Linear SVM,AB negative,100.0,100.0,100.0,1
+Linear SVM,AB positive,100.0,100.0,100.0,1
+Linear SVM,B negative,100.0,100.0,100.0,1
+Linear SVM,B positive,100.0,100.0,100.0,3
+Linear SVM,O negative,50.0,100.0,66.66666666666666,1
+Linear SVM,O positive,66.66666666666666,100.0,80.0,6
+Random Forest,A negative,100.0,100.0,100.0,1
+Random Forest,A positive,0.0,0.0,0.0,4
+Random Forest,AB negative,100.0,100.0,100.0,1
+Random Forest,AB positive,100.0,100.0,100.0,1
+Random Forest,B negative,100.0,100.0,100.0,1
+Random Forest,B positive,60.0,100.0,75.0,3
+Random Forest,O negative,100.0,100.0,100.0,1
+Random Forest,O positive,75.0,100.0,85.71428571428571,6
+Gaussian Naive Bayes,A negative,100.0,100.0,100.0,1
+Gaussian Naive Bayes,A positive,0.0,0.0,0.0,4
+Gaussian Naive Bayes,AB negative,0.0,0.0,0.0,1
+Gaussian Naive Bayes,AB positive,100.0,100.0,100.0,1
+Gaussian Naive Bayes,B negative,100.0,100.0,100.0,1
+Gaussian Naive Bayes,B positive,50.0,100.0,66.66666666666666,3
+Gaussian Naive Bayes,O negative,100.0,100.0,100.0,1
+Gaussian Naive Bayes,O positive,75.0,100.0,85.71428571428571,6

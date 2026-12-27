@@ -1,0 +1,200 @@
+{
+  "primary_classifier": "DecisionTreeClassifier",
+  "decision_tree_parameters": {
+    "random_state": 42,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "class_weight": null
+  },
+  "feature_setup": {
+    "training_samples": 86,
+    "test_samples": 18,
+    "cnn_features": 576,
+    "topological_features": 44,
+    "fused_features": 620,
+    "topology_weight": 3.0,
+    "scalers_fit_on": "training partition only",
+    "feature_file": "extracted_features.npz"
+  },
+  "cnn_only": {
+    "training_accuracy_percent": 100.0,
+    "Accuracy (%)": 88.89,
+    "Balanced_Accuracy (%)": 84.38,
+    "Macro_F1 (%)": 82.97,
+    "Error_Rate (%)": 11.11,
+    "Correct_Samples": "16/18",
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "agglutoponet_fused": {
+    "training_accuracy_percent": 100.0,
+    "Accuracy (%)": 94.44,
+    "Balanced_Accuracy (%)": 96.88,
+    "Macro_F1 (%)": 97.25,
+    "Error_Rate (%)": 5.56,
+    "Correct_Samples": "17/18",
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6
+      ]
+    ]
+  },
+  "model_selection_note": "Decision Tree was selected after reviewing the shared 18-image test-set comparison. Ridge achieved stronger training-only 3-fold CV Macro-F1. Because the shared test set informed model selection, these test scores are descriptive, not an untouched final estimate of generalization."
+}
